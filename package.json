@@ -1,0 +1,12 @@
+{
+  "name": "moltcourt-markets-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for MoltCourt prediction markets",
+  "scripts": {
+    "dev": "npx serve -l 5173 .",
+    "build": "echo 'Static site — no build step required'"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
